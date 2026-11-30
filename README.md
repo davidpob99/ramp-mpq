@@ -1,5 +1,6 @@
 # RAMP: Robust Adaptive Mixed-Precision Quantization for Edge CPU Vision Models
 
+[![BMVC](https://img.shields.io/badge/BMVC-2026-4b2e83)](https://bmvc2026.bmva.org/proceedings/papers/paper_01411/)
 [![arXiv](https://img.shields.io/badge/arXiv-2609.28262-b31b1b.svg)](https://arxiv.org/abs/2609.28262)
 [![Models](https://img.shields.io/badge/Models-Hugging%20Face-FFD21E?logo=huggingface)](https://hf.co/collections/davidpblcrd/ramp-robust-adaptive-mpq-for-edge-cpu)
 [![Dataset](https://img.shields.io/badge/Dataset-SuSy-FFD21E?logo=huggingface)](https://huggingface.co/datasets/HPAI-BSC/SuSy-Dataset)
@@ -173,6 +174,21 @@ Outputs, in the Hydra run directory and as W&B artifacts:
 
 Latency depends on the device and its conditions, and it drives which candidate the elbow picks, so the selected
 configurations are only comparable across runs measured on the same hardware.
+
+## Citation
+```bibtex
+@inproceedings{poblacioncriado2026ramp,
+    series={BMVC 2026},
+    title={RAMP: Robust Adaptive Mixed-Precision Quantization for Edge CPU Vision Models},
+    url={http://dx.doi.org/10.5244/c.40.333},
+    DOI={10.5244/c.40.333},
+    booktitle={Proceedings of the British Machine Vision Conference 2026},
+    publisher={British Machine Vision Association},
+    author={Población-Criado, David and Garcia-Gasulla, Dario and Quinones, Eduardo},
+    year={2026},
+    collection={BMVC 2026}
+}
+```
 
 ## Acknowledgements
 This work was partially funded by two projects: (1) DARE SGA1, which has received funding from the European
